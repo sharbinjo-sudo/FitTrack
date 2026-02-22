@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal"
+    android:background="#FAFAFA">
+
+    <!-- App Title -->
+    <TextView
+        android:id="@+id/tvAppTitle"
+        android:text="@string/app_name"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#222222"
+        android:layout_marginBottom="10dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <!-- Shows which sensor mode is active -->
+    <TextView
+        android:id="@+id/tvSensorMode"
+        android:text="Sensor Mode: Loading..."
+        android:textSize="14sp"
+        android:textColor="#555555"
+        android:layout_marginBottom="20dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <!-- Progress Bar -->
+    <ProgressBar
+        android:id="@+id/progressBar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="12dp"
+        android:max="10000"
+        android:progress="0"
+        android:progressTint="#6200EE"
+        android:layout_marginBottom="20dp"
+        android:indeterminate="false" />
+
+    <!-- Steps count -->
+    <TextView
+        android:id="@+id/tvSteps"
+        android:text="0"
+        android:textSize="50sp"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <!-- Labels -->
+    <TextView
+        android:text="Steps"
+        android:textSize="16sp"
+        android:textColor="#555555"
+        android:layout_marginTop="4dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:id="@+id/tvDistance"
+        android:text="0.00 km"
+        android:textSize="18sp"
+        android:textColor="#444444"
+        android:layout_marginTop="12dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:id="@+id/tvCalories"
+        android:text="0 kcal"
+        android:textSize="18sp"
+        android:textColor="#444444"
+        android:layout_marginTop="4dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <!-- Reset Button -->
+    <Button
+        android:id="@+id/btnReset"
+        android:text="Reset Today"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#6200EE"
+        android:layout_marginTop="32dp"
+        android:paddingHorizontal="24dp"
+        android:paddingVertical="8dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+    <Button
+    android:id="@+id/btnHistory"
+    android:text="View History"
+    android:textColor="#FFFFFF"
+    android:backgroundTint="#03A9F4"
+    android:layout_marginTop="16dp"
+    android:paddingHorizontal="24dp"
+    android:paddingVertical="8dp"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content" />
+
+</LinearLayout>
